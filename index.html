@@ -322,6 +322,120 @@ footer{background:var(--cream)}
   .card.pre,.coupon.pre{opacity:1!important;transform:none!important}
   .marquee-track,.phone{animation:none}
 }
+.buy-short{display:none}
+#achadinhos,#grupos,#painel{scroll-margin-top:74px}
+
+/* ---------- mobile-first: geral a partir do print real (360-430px) ---------- */
+@media(max-width:700px){
+  .wrap{padding-left:16px;padding-right:16px}
+
+  /* header: marca + navegação com respiro, sem apertar */
+  .topbar .wrap{padding-top:8px;padding-bottom:8px;gap:8px}
+  .brand{font-size:.74rem;letter-spacing:.09em;gap:7px;min-height:44px}
+  .brand .heart{width:27px;height:27px}
+  .topbar nav{gap:2px;margin-left:auto}
+  .topbar nav a{padding:10px 7px;font-size:.83rem;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+
+  /* hero empilhado, margem única de 16px, nada colado */
+  .hero{padding:28px 0 22px}
+  .hero .wrap{gap:30px}
+  .eyebrow{font-size:.72rem;letter-spacing:.13em;padding:7px 12px}
+  h1{font-size:clamp(3.1rem,16vw,4.2rem);margin:16px 0 4px}
+  .handle{font-size:.95rem}
+  .bio{font-size:1.42rem;margin:14px 0 22px;max-width:32ch}
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-cta .btn{justify-content:center;text-align:center;padding:14px 10px;font-size:.94rem;min-height:50px;white-space:nowrap}
+  .hero-meta{grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+  .hero-meta div b{font-size:1.35rem}
+  .hero-meta div span{font-size:.68rem;letter-spacing:.08em;line-height:1.35;display:block;margin-top:3px}
+  .arch-wrap{width:min(350px,100%)}
+  .arch-ring{inset:-9px}
+  .sticker{left:8px;bottom:26px;max-width:188px;padding:11px 14px}
+  .sticker b{font-size:1.14rem}
+  .sticker2{right:8px;top:44px;padding:8px 13px;font-size:.8rem}
+  .marquee-wrap{padding:10px 0 12px;margin:10px 0 0}
+
+  /* cupom: código e copiar lado a lado, toque grande, sem quebrar */
+  .coupon-zone{padding:26px 0 2px}
+  .coupon-main{padding:20px 20px 16px}
+  .coupon-main h2{font-size:1.72rem}
+  .coupon-main p{font-size:.94rem;line-height:1.45}
+  .coupon-side{flex-direction:row;justify-content:space-between;align-items:center;gap:12px;
+    padding:16px 20px;min-width:0;text-align:left}
+  .coupon-code{font-size:1.28rem;letter-spacing:.1em;white-space:nowrap}
+  .copy-btn{min-height:48px;padding:12px 18px;white-space:nowrap;flex:none}
+
+  /* busca + categorias: bloco compacto, NÃO gruda no header,
+     chips em uma linha rolável com snap e sem barra visível */
+  .shop{padding:36px 0 6px}
+  .shop-head{gap:10px;margin-bottom:16px}
+  .shop-head h2{font-size:2.15rem}
+  .shop-head p{font-size:.96rem;line-height:1.5}
+  .controls{position:static;padding:12px;border-radius:18px;margin-bottom:18px}
+  .search{padding:3px 6px 3px 16px;min-height:50px}
+  .search input{font-size:16px;min-height:44px}
+  .cats{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;margin-top:10px;padding:2px 2px 4px}
+  .cats::-webkit-scrollbar{display:none}
+  .cat{flex:none;scroll-snap-align:start;min-height:44px;padding:10px 17px;font-size:.93rem;white-space:nowrap}
+  .count{margin-top:8px;font-size:.86rem}
+
+  /* produtos: 2 colunas respirando, botão largura total em UMA linha */
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card{border-radius:18px}
+  .card.featured{grid-column:span 2}
+  .card .ph img{aspect-ratio:1/1.02}
+  .card.featured .ph img{aspect-ratio:16/9.5}
+  .tag{top:9px;left:9px;padding:4px 9px;font-size:.68rem}
+  .fav{bottom:9px;right:9px;width:37px;height:37px}
+  .card .body{padding:12px 12px 13px;gap:3px}
+  .card .cat-name{font-size:.66rem;letter-spacing:.13em}
+  .card h3{font-size:1.16rem;line-height:1.14;overflow-wrap:break-word;hyphens:none}
+  .card.featured h3{font-size:1.4rem}
+  .card p{font-size:.84rem;line-height:1.42;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .card.featured p{-webkit-line-clamp:2}
+  .buy{width:100%;min-height:48px;margin-top:12px;padding:0 8px;border-radius:14px;
+    font-size:.9rem;white-space:nowrap;gap:6px}
+  .buy svg{width:13px;height:13px;flex:none}
+  .buy-full{display:none}
+  .buy-short{display:inline}
+  .empty{padding:44px 18px}
+
+  /* grupos: largura total empilhados */
+  .groups{margin-top:48px;border-radius:32px 32px 0 0}
+  .groups .wrap{padding:44px 16px 48px;gap:26px}
+  .groups h2{font-size:2.05rem}
+  .groups .lead{font-size:1rem}
+  .group{gap:13px;padding:14px 15px;min-height:68px;border-radius:16px}
+  .group .g-ico{width:43px;height:43px}
+  .group b{font-size:1rem}
+  .group span{font-size:.85rem;line-height:1.35}
+  .group .go{font-size:1.08rem}
+
+  /* painel: celular dentro da largura, campos e publicar confortáveis */
+  .panel-zone{padding:52px 0 58px}
+  .panel-head{margin-bottom:30px}
+  .panel-head h2{font-size:2.15rem}
+  .panel-head p{font-size:1rem}
+  .panel-grid{gap:30px}
+  .phone-parallax{max-width:100%}
+  .phone{max-width:100%;border-radius:38px;padding:10px}
+  .phone-screen{border-radius:30px;padding:22px 17px 24px;min-height:0}
+  .field input{font-size:16px;min-height:52px;padding:14px 15px}
+  .switch-row{padding:14px 15px}
+  .publish{min-height:54px;font-size:1.02rem}
+  .panel-points{gap:20px}
+  footer{padding:30px 0 40px}
+}
+@media(max-width:380px){
+  .brand{font-size:.68rem;letter-spacing:.07em}
+  .topbar nav a{padding:10px 5px;font-size:.79rem}
+  .hero-cta .btn{font-size:.88rem;padding:14px 6px}
+  .coupon-code{font-size:1.14rem}
+  .copy-btn{padding:12px 14px;font-size:.92rem}
+  .buy{font-size:.85rem}
+  .group .go{display:none}
+}
 </style>
 <noscript><style>.line-inner{transform:none}</style></noscript>
 </head>
@@ -574,7 +688,7 @@ function render(){
       +'<button class="fav" type="button" aria-label="Favoritar '+p.name+'"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7-4.6-9.3-8.7C1.2 8.9 2.9 5.5 6.1 5.5c1.8 0 3.1 1 3.9 2.2h4c.8-1.2 2.1-2.2 3.9-2.2 3.2 0 4.9 3.4 3.4 6.3C19 15.9 12 20.5 12 20.5z" transform="scale(.94) translate(.8,0)"/></svg></button>'
       +"</div>"
       +'<div class="body"><span class="cat-name">'+p.cat+"</span><h3>"+p.name+"</h3><p>"+p.desc+"</p>"
-      +'<a class="buy" href="'+p.link+'" target="_blank" rel="noopener">Ver '+(p.store==="Mercado Livre"?"no Mercado Livre":"na Shopee")+' <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>'
+      +'<a class="buy" href="'+p.link+'" target="_blank" rel="noopener"><span class="buy-full">Ver '+(p.store==="Mercado Livre"?"no Mercado Livre":"na Shopee")+'</span><span class="buy-short">Ver '+(p.store==="Mercado Livre"?"no M. Livre":"na Shopee")+'</span> <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>'
       +"</div></article>";
   }).join("");
   empty.style.display=list.length?"none":"block";
